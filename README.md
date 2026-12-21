@@ -153,7 +153,8 @@ telegram-ai-summary demo  # Genera una infografía de demostración sin necesida
 ## 🛡️ Créditos y Reconocimientos
 
 - **REA MCP (`rea-agents@6.7.0`)**: Capacidades de análisis de ejecución web, auditoría estática y estabilización de fuentes.
-- **Google Gemini**: Modelos multimodales para síntesis conversacional y análisis de tono humorístico.
+- **ElevenLabs MCP**: Integración de voz en el ecosistema local `MCP Telegram` (puente NTFS para `speech_to_text` / `isolate_audio` y capa local gratuita 0 € con Whisper offline y Edge TTS).
+- **Google Gemini**: Cascada activa de 7 modelos (`gemini-3.8-flash`, `gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, `gemini-3-flash-preview`, `gemini-flash-lite-latest`) para síntesis conversacional y análisis de tono humorístico.
 - **Telethon**: Cliente MTProto asíncrono para Telegram.
 - **Playwright**: Motor de renderizado Chromium de alta resolución.
 
