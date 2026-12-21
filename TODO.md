@@ -75,4 +75,5 @@ Living tracking document for the implementation status, verified production mile
 - [x] **Editable Python package layout**: Standard `src/` distribution with `pip install -e .` and console entrypoint `telegram-ai-summary`.
 - [x] **Strict Bilingual Parity (`README.md` & `README_EN.md`)**: Complete technical documentation in English and Spanish with interactive top switcher.
 - [x] **Anti-duplication scheduling guidance (`v0.4.3`)**: Documented in workflows and READMEs to disable `on: schedule:` when using `cron-job.org` (`repository_dispatch`) so free-tier GitHub cron delays (3–9h) do not generate duplicate out-of-hours digests.
+- [x] **Companion Local Ecosystem Documentation (`v0.4.4`)**: Documented the local `MCP Telegram` server capabilities (ElevenLabs voice bridge, free offline Whisper STT, free Edge TTS replies, REA local synergies, and `strix-security-audit` dual pre-release workflow) across `README.md`, `README_EN.md`, `task.md`, and `walkthrough.md` with zero extra CI/CLI dependencies.
 - [x] **Editorial Architecture Diagram (`diagram-design`)**: High-fidelity dark/light/universal SVGs and Retina @2x PNGs embedded with responsive `<picture>` tags.

@@ -1,4 +1,16 @@
-# Task: Anti-Duplication Cloud Scheduling Guidance (v0.4.3)
+# Task: Ecosystem Documentation Sync (ElevenLabs, Local Free Tier & Strix) (v0.4.4)
+
+## Objective
+Synchronize the public template (`v0.4.4`) with `reconectados-summary-bot` (`v1.2.4`), documenting the latest companion local `MCP Telegram` features (ElevenLabs bridge, offline Whisper STT, free Edge TTS, REA synergies) and `strix-security-audit` pre-release guidance without adding runtime dependencies.
+
+## Checklist (v0.4.4)
+- [x] 1. Updated `README.md` and `README_EN.md` with `v0.4.4` badges and companion ecosystem section.
+- [x] 2. Bumped `pyproject.toml` to `0.4.4` and updated `TODO.md`, `task.md`, and `walkthrough.md`.
+- [x] 3. Rebuilt `dist/*`, pushed to `main`, published Release `v0.4.4`, and updated Projects V2.
+
+---
+
+# Task (Historical): Anti-Duplication Cloud Scheduling Guidance (v0.4.3)
 
 ## Objective
 Synchronize the public template with the production fix in `reconectados-summary-bot` (`v1.2.3`), documenting in workflows and bilingual docs that `on: schedule:` must be disabled when using `cron-job.org` (`repository_dispatch`) to avoid duplicate, 3–9h delayed runs.

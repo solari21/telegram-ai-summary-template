@@ -7,7 +7,7 @@
   &nbsp;
   <img src="https://img.shields.io/badge/python-3.11+-blue.svg?style=flat&logo=python&logoColor=white" height="20" alt="Python Version" />
   &nbsp;
-  <a href="https://github.com/solari21/telegram-ai-summary-template/releases/tag/v0.4.3"><img src="https://img.shields.io/badge/release-v0.4.3-blue.svg?style=flat&logo=github" height="20" alt="Release v0.4.3" /></a>
+  <a href="https://github.com/solari21/telegram-ai-summary-template/releases/tag/v0.4.4"><img src="https://img.shields.io/badge/release-v0.4.4-blue.svg?style=flat&logo=github" height="20" alt="Release v0.4.4" /></a>
   &nbsp;
   <img src="https://img.shields.io/badge/REA%20MCP-Web%20Stability-success?style=flat&logo=shield&logoColor=white" height="20" alt="REA MCP Web Stability" />
   &nbsp;
@@ -76,7 +76,19 @@ Se ejecuta automáticamente 3 veces al día en minutos alternos (`:02` y `:32`) 
 
 ---
 
-## ⚡ Guía Anti-Duplicados en Programación Cloud (v0.4.3)
+## ⚡ Novedades del Ecosistema y Seguridad Pre-Release (v0.4.4)
+
+Sincronización documental con `v1.2.4` en `reconectados-summary-bot` y el ecosistema local **MCP Telegram** (manteniendo **0 dependencias extra** en GitHub Actions y en el paquete CLI):
+
+* 🎙️ **Integración de Voz ElevenLabs y Capa Local Gratuita (0 €)** *(servidor local `MCP Telegram`)*:
+  - `telegram_stage_voice_for_elevenlabs`: prepara notas de voz vía hardlink NTFS hacia `MCP ElevenLabs` para diarización (`speech_to_text`) o aislamiento de voz (`isolate_audio`).
+  - `telegram_list_elevenlabs_audio`: inventario de `elevenlabs_io/inbox` y `elevenlabs_io/outbox`.
+  - `telegram_transcribe_voice_local`: transcripción **offline gratuita** con Whisper local (`.ogg`, `.oga`, `.opus`, `.mp3`, `.wav`, `.m4a`) con exportación `.json`/`.srt`.
+  - `telegram_generate_voice_reply_local`: generación gratuita de respuestas de voz MP3 con Edge TTS (`es-ES-AlvaroNeural` u otras voces) listas para `telegram_send_file`.
+* 🛡️ **Auditoría de Seguridad Pre-Release (`strix-security-audit`)**: Flujo dual sin Docker local (análisis estático `verify_ast_clean.py` + `Obscura`/`REA` en Windows; Strix completo opcional en GitHub Actions `ubuntu-latest`).
+* 🔬 **Sinergias Locales REA MCP**: Referencia a `telegram_audit_session`, `telegram_inspect_file` y `telegram_decompile_sticker` como complemento a la estabilidad web de `card_renderer.py`.
+
+### Hitos Previos (v0.4.3)
 
 Sincronización con la mejora de producción (`v1.2.3` en `reconectados-summary-bot`):
 

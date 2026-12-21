@@ -1,4 +1,13 @@
-# Walkthrough: Anti-Duplication Cloud Scheduling Guidance (v0.4.3)
+# Walkthrough: Ecosystem Documentation Sync (v0.4.4)
+
+Synchronized `telegram-ai-summary-template` (`v0.4.4`) with `reconectados-summary-bot` (`v1.2.4`) to document the latest companion local `MCP Telegram` features with zero added CI/CLI dependencies:
+- **ElevenLabs Voice Integration & Free Local Tier (0 €)**: `telegram_stage_voice_for_elevenlabs`, `telegram_list_elevenlabs_audio`, `telegram_transcribe_voice_local` (offline Whisper with `.json`/`.srt`), and `telegram_generate_voice_reply_local` (Edge TTS MP3 to `outbox/`).
+- **Pre-Release Security Audit (`strix-security-audit`)**: Dual workflow without local Docker (local static/dynamic audit + full Strix optional on GitHub Actions `ubuntu-latest`).
+- **Local REA MCP Synergies**: Reference to `telegram_audit_session`, `telegram_inspect_file`, and `telegram_decompile_sticker` alongside `card_renderer.py`.
+
+---
+
+# Walkthrough (Historical): Anti-Duplication Cloud Scheduling Guidance (v0.4.3)
 
 This document certifies the synchronization of `telegram-ai-summary-template` (`v0.4.3`) with the production scheduling fix in `reconectados-summary-bot` (`v1.2.3`).
 
