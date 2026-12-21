@@ -37,7 +37,7 @@ Real sample of the high-definition infographic automatically rendered by this bo
   1. **Slot-Based Summaries**: Morning (07:00), Midday (14:30), and Evening (22:00) with dynamic subtitles and fixed inspection windows.
   2. **Full-Day Summary**: Midnight recap covering 24 full hours (00:00 to 23:59).
   3. **On-Demand Manual Trigger**: Dispatch anytime from GitHub Actions or CLI with custom relative hours (e.g., 2, 4, 8, 12, 24, 48) and titles.
-- 🧠 **5-Model AI Cascade with Exponential Backoff**: Built for cutting-edge **Google Gemini 3.8 Flash**, with automated retries (3s / 6s backoff) and graceful fallback to **3.5 Flash**, **3.5 Flash Lite**, **2.0 Flash**, and **2.0 Flash Lite** during server traffic spikes (503 / 500 / 429).
+- 🧠 **7-Model Active AI Cascade with Exponential Backoff**: Built for **Google Gemini 3.8 Flash**, with automated retries (3s / 6s backoff) and graceful fallback to `gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, `gemini-3-flash-preview`, and `gemini-flash-lite-latest` during server traffic spikes (503 / 500 / 429).
 - 🎨 **Web Stability & Razor-Sharp Rendering (REA MCP Integration)**: Custom Jinja2 HTML5/CSS3 template rendered with Playwright Chromium at 2x Retina scale. Integrates **REA MCP** web execution stabilization (`document.fonts.ready` & double `requestAnimationFrame`), preventing layout shifts and pixelated font fallbacks.
 - 🔐 **Zero-Leak Architecture**: Uses Telethon `StringSession` and encrypted GitHub Actions Secrets. No SQLite session database files on disk.
 - 🕒 **Smart Timezone Detection**: Automatically calculates inspection windows and converts timestamps to your local timezone (e.g., `Europe/Madrid`).
@@ -110,8 +110,6 @@ This update resolves type mismatch errors (`AttributeError: 'list' object has no
 * 🚀 **Refreshed Model Cascade**: Integrated `gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3-flash-preview`, and `gemini-flash-lite-latest`, removing 404 endpoints and tuning failover timeouts to 40s.
 
 ### Prior Milestones (v0.4.0)
-This update brought critical production-tested stability and performance enhancements:
-
 This update brings critical production-tested stability and performance enhancements:
 
 * 🎯 **Direct MTProto Navigation with `offset_date`**: Telethon navigates directly to the trailing edge of each clock window without downloading subsequent group messages. This neutralizes iteration quota exhaustion (`limit=400`) and guarantees digests finish in ~1 second.
@@ -147,7 +145,7 @@ You can also install and run this project as a standard Python CLI tool:
 
 ```bash
 pip install .
-telegram-ai-summary --demo  # Generates a demo infographic without requiring credentials
+telegram-ai-summary demo  # Generates a demo infographic without requiring credentials
 ```
 
 ---

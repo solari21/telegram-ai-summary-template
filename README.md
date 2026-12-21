@@ -37,7 +37,7 @@ Ejemplo real de la infografía en alta definición generada automáticamente por
   1. **Resúmenes por Franjas**: Matinal (07:00), Mediodía (14:30) y Nocturna (22:00) con subtítulos dinámicos y ventanas fijas de inspección.
   2. **Resumen Diario Completo**: Recopilación a medianoche que cubre las 24 horas del día (00:00 a 23:59).
   3. **Lanzamiento Manual a la Carta**: Ejecuta en cualquier momento desde GitHub Actions o CLI con horas relativas personalizadas (ej. 2, 4, 8, 12, 24, 48) y títulos custom.
-- 🧠 **Cascada de 5 Modelos de IA con Reintentos Exponenciales**: Diseñado para el vanguardista **Google Gemini 3.8 Flash**, con reintentos automáticos (backoff de 3s / 6s) y conmutación tolerante a fallos hacia **3.5 Flash**, **3.5 Flash Lite**, **2.0 Flash** y **2.0 Flash Lite** ante picos de servidores de Google (503 / 500 / 429).
+- 🧠 **Cascada de 7 Modelos Activos de IA con Reintentos Exponenciales**: Diseñado para **Google Gemini 3.8 Flash**, con reintentos automáticos (backoff de 3s / 6s) y conmutación tolerante a fallos hacia `gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, `gemini-3-flash-preview` y `gemini-flash-lite-latest` ante picos de servidores de Google (503 / 500 / 429).
 - 🎨 **Estabilidad Web & Renderizado Nítido (REA MCP Integration)**: Plantilla personalizada Jinja2 HTML5/CSS3 renderizada con Playwright Chromium con factor de escala 2x (Retina). Integra el motor de estabilización de ejecución web de **REA MCP** (`document.fonts.ready` y doble frame de composición con `requestAnimationFrame`), eliminando layout shifts y fuentes de fallback pixeladas.
 - 🔐 **Arquitectura Cero Fugas**: Utiliza `StringSession` de Telethon y secretos cifrados de GitHub Actions. Sin archivos SQLite de sesión en disco.
 - 🕒 **Detección Inteligente de Zonas Horarias**: Calcula automáticamente las ventanas de inspección y convierte los timestamps a tu zona horaria local (ej. `Europe/Madrid`).
@@ -110,8 +110,6 @@ Esta versión resuelve de raíz los fallos de tipo (`AttributeError: 'list' obje
 * 🚀 **Cascada de Modelos Actualizada**: Añadidos `gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3-flash-preview` y `gemini-flash-lite-latest`, purgando endpoints 404 y optimizando timeouts a 40s.
 
 ### Hitos Previos (v0.4.0)
-Esta actualización incorporó mejoras de estabilidad y rendimiento:
-
 Esta actualización incorpora mejoras críticas de estabilidad y rendimiento probadas en entornos de alta producción:
 
 * 🎯 **Navegación MTProto Directa con `offset_date`**: Telethon salta directamente al instante final de cada franja horaria sin descargar los mensajes posteriores del grupo. Esto elimina la inanición por límite de iteración (`limit=400`) y garantiza que los resúmenes programados o manuales se procesen en ~1 segundo.
@@ -147,7 +145,7 @@ También puedes instalar este proyecto como un paquete CLI estándar:
 
 ```bash
 pip install .
-telegram-ai-summary --demo  # Genera una infografía de demostración sin necesidad de credenciales
+telegram-ai-summary demo  # Genera una infografía de demostración sin necesidad de credenciales
 ```
 
 ---

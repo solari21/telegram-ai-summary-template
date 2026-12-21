@@ -49,7 +49,7 @@ This document certifies the synchronization of the public template `telegram-ai-
 - **Enforced `responseSchema`**: Directly instructs the Gemini API to format its response as a typed JSON object, eliminating unwanted array wrapping from fallback models.
 - **Defensive Normalization Pipeline (`normalize_summary_data`)**: Automatically inspects the parsed JSON payload and converts any list or non-dict return into a valid template dictionary with all required keys.
 - **Dual-Layer Renderer Shield**: `card_renderer.py` normalizes its input dictionary prior to accessing attributes or rendering Jinja2 templates.
-- **Refreshed Model Cascade**: Includes active models (`gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3.5-flash`, `gemini-3-flash-preview`, `gemini-flash-lite-latest`) with pruned endpoints.
+- **Refreshed Model Cascade (7 active models)**: `gemini-3.8-flash`, `gemini-3.7-flash`, `gemini-3.6-flash`, `gemini-3.5-flash`, `gemini-3.5-flash-lite`, `gemini-3-flash-preview`, and `gemini-flash-lite-latest` with pruned deprecated endpoints.
 - **Optimized 40s Failover**: Ensures swift model failovers when a primary model encounters heavy load.
 
 ---
